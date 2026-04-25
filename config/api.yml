@@ -1,0 +1,31 @@
+host: 0.0.0.0
+port: 8000
+api_prefix: /api
+cors_allow_origins:
+  - http://127.0.0.1:8000
+  - http://localhost:8000
+  - http://127.0.0.1:5173
+  - http://localhost:5173
+cors_allow_methods: ["GET", "POST", "DELETE", "OPTIONS"]
+cors_allow_headers: ["Content-Type", "Authorization"]
+display_timezone: Asia/Shanghai
+conversation_memory_rounds: 6
+conversation_summary_batch_rounds: 3
+conversation_summary_max_chars: 600
+uvicorn_log_level: warning
+uvicorn_access_log: false
+auth_cookie_name: robot_agent_session
+auth_cookie_secure: false
+auth_cookie_samesite: lax
+auth_cookie_domain: ""
+auth_cookie_path: /
+log_rag_prompt: false
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  user: robot_agent
+  password: change_me
+  database: robot_agent
+  charset: utf8mb4
+  connect_timeout: 5
+  session_expire_days: 7

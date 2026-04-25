@@ -1,0 +1,22 @@
+default_user_location: 北京
+default_timezone: Asia/Shanghai
+
+location_service_timeout_seconds: 5
+location_cache_ttl_seconds: 1800
+location_api_url: https://ipapi.co/city
+location_fallback_api_url: https://ipwho.is/
+
+api_request_timeout_seconds: 10
+http_retry_total: 2
+http_retry_connect: 2
+http_retry_read: 2
+http_retry_backoff_factor: 0.6
+http_user_agent: agent-project/1.0
+
+current_time_api_base_url: https://time.now/developer/api/timezone
+
+weather_geocode_api_url: https://nominatim.openstreetmap.org/search
+weather_geocode_fallback_api_url: https://geocoding-api.open-meteo.com/v1/search
+weather_geocode_limit: 5
+weather_geocode_language: zh
+weather_api_url: https://api.open-meteo.com/v1/forecast

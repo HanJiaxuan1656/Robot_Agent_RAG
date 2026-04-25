@@ -1,0 +1,15 @@
+[Unit]
+Description=Robot Agent API Service
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/robot-agent
+EnvironmentFile=/etc/robot-agent.env
+ExecStart=/usr/bin/python3 /opt/robot-agent/api_server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

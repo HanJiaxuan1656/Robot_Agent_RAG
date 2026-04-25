@@ -1,0 +1,13 @@
+streamlit
+langchain
+langgraph
+langchain-chroma
+langchain-community
+langchain-text-splitters
+dashscope
+pypdf
+PyYAML
+requests
+fastapi
+uvicorn
+PyMySQL
